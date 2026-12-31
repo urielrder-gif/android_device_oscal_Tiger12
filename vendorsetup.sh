@@ -5,6 +5,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-add_lunch_combo omni_Tiger12-user
-add_lunch_combo omni_Tiger12-userdebug
-add_lunch_combo omni_Tiger12-eng
+add_lunch_combo omni_tiger12-user
+add_lunch_combo omni_tiger12-userdebug
+add_lunch_combo omni_tiger12-eng
