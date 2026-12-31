@@ -137,3 +137,11 @@ TW_LOAD_VENDOR_MODULES := "focaltech_tp.ko"
 TW_BRIGHTNESS_PATH := "/sys/class/leds/lcd-backlight/brightness"
 TW_MAX_BRIGHTNESS := 255
 TW_DEFAULT_BRIGHTNESS := 255
+
+# OrangeFox Screen & Notch Adjustment (OSCAL Tiger 12)
+OF_SCREEN_H := 2460
+OF_STATUS_H := 100
+OF_STATUS_INDENT_LEFT := 48
+OF_STATUS_INDENT_RIGHT := 48
+OF_CLOCK_POS := 1
+OF_ALLOW_DISABLE_NAVBAR := 0
