@@ -110,7 +110,7 @@ PLATFORM_VERSION := 16.1.0
 # TWRP Configuration
 TW_THEME := portrait_hdpi
 TW_EXTRA_LANGUAGES := true
-TW_SCREEN_BLANK_ON_BOOT := true
+TW_SCREEN_BLANK_ON_BOOT := false
 TW_INPUT_BLACKLIST := "hbtp_vm"
 TW_USE_TOOLBOX := true
 TW_INCLUDE_REPACKTOOLS := true
@@ -129,3 +129,11 @@ OF_SKIP_MULTIUSER_FOLDERS_BACKUP := 1
 
 # Build vendor_boot.img with recovery ramdisk
 BOARD_BUILD_SYSTEM_ROOT_IMAGE := false
+
+# Fix blurry display & load FocalTech touchscreen
+TARGET_SCREEN_WIDTH := 1080
+TARGET_SCREEN_HEIGHT := 2460
+TW_LOAD_VENDOR_MODULES := "focaltech_tp.ko"
+TW_BRIGHTNESS_PATH := "/sys/class/leds/lcd-backlight/brightness"
+TW_MAX_BRIGHTNESS := 255
+TW_DEFAULT_BRIGHTNESS := 120
