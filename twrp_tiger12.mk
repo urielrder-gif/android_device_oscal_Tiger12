@@ -36,3 +36,6 @@ OF_STATUS_INDENT_LEFT := 48
 OF_STATUS_INDENT_RIGHT := 48
 OF_CLOCK_POS := 1
 OF_ALLOW_DISABLE_NAVBAR := 0
+
+# Force build vendor_boot image in minimal recovery manifest
+PRODUCT_BUILD_VENDOR_BOOT_IMAGE := true
