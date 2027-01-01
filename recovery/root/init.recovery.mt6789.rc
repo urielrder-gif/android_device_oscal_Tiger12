@@ -10,6 +10,8 @@ on fs && property:ro.debuggable=0
 on fs
     insmod /lib/modules/spi-mt65xx.ko
     insmod /lib/modules/i2c-mt65xx.ko
+    insmod /lib/modules/mtk_disp_notify.ko
+    insmod /lib/modules/mtk_panel_ext.ko
     insmod /lib/modules/focaltech_tp.ko
     write /sys/class/leds/lcd-backlight/brightness 255
 
