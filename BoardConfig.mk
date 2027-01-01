@@ -65,7 +65,7 @@ BOARD_MKBOOTIMG_ARGS += --ramdisk_offset $(BOARD_RAMDISK_OFFSET)
 BOARD_KERNEL_IMAGE_NAME := Image
 # TARGET_FORCE_PREBUILT_KERNEL := true
 # TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilt/kernel
-BOARD_PREBUILT_DTBIMAGE_DIR := $(DEVICE_PATH)/prebuilt
+TARGET_PREBUILT_DTB := $(DEVICE_PATH)/prebuilt/dtb.img
 
 # Vendor Boot specific configuration (Oscal Tiger 12 GKI)
 BOARD_USES_GENERIC_KERNEL_IMAGE := true
