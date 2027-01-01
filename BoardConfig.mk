@@ -21,7 +21,8 @@ AB_OTA_PARTITIONS += \
     boot \
     product \
     vbmeta_vendor \
-    system_ext
+    system_ext \
+    vendor_boot
 BOARD_USES_RECOVERY_AS_BOOT := false
 
 # Architecture
